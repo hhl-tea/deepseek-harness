@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="feat-panel" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4D8BFF"/>
+      <stop offset="1" stop-color="#23C3A6"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#070B14"/>
+  <rect x="11" y="13" width="14" height="38" rx="4" fill="url(#feat-panel)" opacity="0.55"/>
+  <rect x="31" y="13" width="22" height="10" rx="3.4" fill="url(#feat-panel)"/>
+  <rect x="31" y="27" width="22" height="10" rx="3.4" fill="url(#feat-panel)" opacity="0.78"/>
+  <rect x="31" y="41" width="22" height="10" rx="3.4" fill="url(#feat-panel)" opacity="0.56"/>
+</svg>

@@ -1,0 +1,8 @@
+{
+  "meta": {
+    "title": "DSH 功能总览",
+    "description": "左侧栏的整机能力大屏，汇总 DeepSeek Harness 的全部功能，含子代理。"
+  },
+  "panel": "DSH 功能总览",
+  "subtitle": "整机能力大屏"
+}

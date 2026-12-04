@@ -1,0 +1,8 @@
+{
+  "meta": {
+    "title": "DSH features",
+    "description": "A dashboard in the left sidebar that summarizes every DeepSeek Harness capability, subagents included."
+  },
+  "panel": "DSH features",
+  "subtitle": "Capability overview"
+}
